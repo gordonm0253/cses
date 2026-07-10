@@ -6,7 +6,7 @@ So far, I have done almost all solutions in Java, with the exception of a few in
 
 Introductory Problems: 22/24  
 Sorting and Searching: 28/35  
-Dynamic Programming: 19/23  
+Dynamic Programming: 20/23  
 Graph Algorithms: 15/36  
 Range Queries: 1/25  
 Tree Algorithms: 2/16  
