@@ -10,9 +10,9 @@ Dynamic Programming: 21/23
 Graph Algorithms: 15/36  
 Range Queries: 1/25  
 Tree Algorithms: 2/16  
-Math Algorithms: 2/37  
+Math Algorithms: 4/37  
 String Algorithms: 0/21  
-Geometry: 0/16  
+Geometry: 0/16
 Advanced Techniques: 0/25  
 Sliding Window Problems: 0/11  
 Interactive Problems: 0/6  
